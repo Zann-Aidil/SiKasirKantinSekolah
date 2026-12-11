@@ -1,0 +1,14 @@
+{
+  "name": "si-kasir-kantin-sekolah",
+  "version": "1.0.0",
+  "description": "Aplikasi kasir kantin sekolah untuk pencatatan menu, diskon paket jajan, dan rekap penjualan harian.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test tests/polaMenuKantin.test.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.1"
+  }
+}
