@@ -18,3 +18,10 @@ test("menghitung diskon paket untuk jajanan ringan >= 10 bungkus", () => {
 test("menolak format kode menu yang tidak diawali KNT", () => {
   assert.throws(() => terjemahkanKodeMenu("MENU-01"), /KNT-KATEGORI-NOMOR/);
 });
+
+test("tidak memberi diskon bila jumlah beli di bawah batas paket", () => {
+  const hasil = hitungTotalBayar(4000, 3, "KNT-MNM-01");
+  assert.equal(hasil.subtotal, 12000);
+  assert.equal(hasil.diskon, 0);
+  assert.equal(hasil.totalAkhir, 12000);
+});
